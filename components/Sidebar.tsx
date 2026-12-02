@@ -143,7 +143,7 @@ export function Sidebar({ role, onClose }: { role?: string; onClose?: () => void
             onMouseEnter={(e) => (e.currentTarget.style.color = '#6b7db3')}
             onMouseLeave={(e) => (e.currentTarget.style.color = '#4a5a8a')}
           >
-            Saidi Tembo
+            WheelProZm
           </a>
         </p>
       </div>
